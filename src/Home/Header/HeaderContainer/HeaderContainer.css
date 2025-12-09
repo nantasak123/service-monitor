@@ -1,0 +1,55 @@
+.header-container{
+    margin: 15% auto;
+}
+/* graph image */
+.header-graph{
+    position: relative;
+    margin: auto;
+    width: 90%;
+}
+.header-graph>img{
+    width: 100%;
+}
+#post-type,
+#total-like{
+    position: absolute;
+}
+#post-type{
+    width: 30%;
+    left: -10%;
+    top: -10%;
+}
+#total-like{
+    width: 30%;
+    right: -5%;
+    top: 12%;
+}
+/* container topic */
+.header-container>h1{
+    font-weight: 900;
+    font-size: 2rem;
+    margin: 2rem 0;
+}
+/* container brands */
+.header-brand{
+    margin: 2rem 0;
+    width: 80%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.header-brand>img{
+    width: 100%;
+    margin: 1.5rem 0;
+}
+#header-brand-1{
+    grid-column: 1/2;
+}
+#header-brand-2{
+    grid-column: 3/4;
+}
+#header-brand-3{
+    grid-column: 1/2;
+}
+#header-brand-4{
+    grid-column: 3/4;
+}

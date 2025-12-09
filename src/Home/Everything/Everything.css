@@ -1,0 +1,46 @@
+.everything {
+  margin: 5%;
+}
+.everything-container-1 {
+  width: fit-content;
+  position: relative;
+  margin: auto;
+  .peper {
+    width: 100%;
+  }
+  .cicle_1 {
+    width: 60%;
+    bottom: 5%;
+    right: 0;
+  }
+  .square {
+    width: 40%;
+    top: 0;
+  }
+  .income {
+    width: 50%;
+    top: -2%;
+    right: -3%;
+  }
+  .total_like {
+    width: 60%;
+    top: 20%;
+  }
+}
+.everything-container-2 {
+  padding: 5%;
+  h1 > span {
+    padding-left: 5px;
+  }
+  >ul{
+    margin: 30px 0;
+}
+  >ul > li {
+    background-color: #fff3ef;
+    width: 100%;
+    padding: 20px;
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+  }
+}
